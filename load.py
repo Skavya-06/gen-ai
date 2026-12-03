@@ -8,5 +8,5 @@ def load_pdf(path):
     return text
 
 if __name__=="__main__":
-    text=load_pdf("/Users/anshikagupta/lect_2/sample.pdff/sample.pdf")
+    text=load_pdf("/Users/kavyasrivastava/Downloads/genai-3-12-26/sample.pdff/sample.pdf")
     print(text[0:300])
